@@ -1,0 +1,11 @@
+EmployeeID,Name,Age,Gender,DepartmentID,JoinDate
+101,Ali,25,Male,1,2022-01-15
+102,Sara,30,Female,2,2021-08-20
+103,Ahmed,28,Male,1,2023-03-10
+104,Ayesha,27,Female,3,2022-11-05
+105,John,35,Male,4,2020-07-12
+106,Fatima,29,Female,2,2021-09-18
+107,Bilal,31,Male,1,2019-06-25
+108,Zain,26,Male,3,2023-05-08
+109,Maryam,32,Female,4,2020-10-30
+110,Usman,24,Male,2,2024-02-01
